@@ -1,0 +1,14 @@
+# Trading Alpha Bot Dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+pyyaml>=6.0
+python-dotenv>=1.0.0
+aiohttp>=3.8.0
+asyncio>=3.4.3
+ccxt>=4.0.0  # Exchange connections
+python-telegram-bot>=20.0  # Telegram alerts
+requests>=2.31.0  # HTTP requests
+
+# Optional: Data sources
+# yfinance>=0.2.0  # Yahoo Finance
+# ccxt>=4.0.0  # Crypto exchanges
