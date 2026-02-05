@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🤖 Trading Alpha Bot | Automated Trading Signals</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: system-ui, sans-serif; background: #0a0a0f; color: #fff; line-height: 1.6; }
+        .hero { text-align: center; padding: 100px 20px; background: linear-gradient(135deg, #0d1b2a 0%, #1b263b 50%, #0d1b2a 100%); }
+        .hero h1 { font-size: 3.5rem; margin-bottom: 20px; background: linear-gradient(90deg, #00ff88, #00d4ff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero p { font-size: 1.3rem; color: #aaa; max-width: 700px; margin: 0 auto 40px; }
+        .tagline { font-size: 1.5rem; color: #00ff88; margin-bottom: 30px; font-weight: bold; }
+        .stats { display: flex; justify-content: center; gap: 60px; margin-bottom: 50px; flex-wrap: wrap; }
+        .stat { text-align: center; }
+        .stat-num { font-size: 2.5rem; font-weight: bold; color: #00ff88; }
+        .stat-label { color: #888; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; padding: 60px 20px; max-width: 1200px; margin: 0 auto; }
+        .card { background: #12121a; border-radius: 16px; padding: 30px; border: 1px solid #2a2a3a; }
+        .card h3 { font-size: 1.4rem; margin-bottom: 15px; color: #00d4ff; }
+        .card p { color: #aaa; margin-bottom: 15px; }
+        .card-icon { font-size: 3rem; margin-bottom: 20px; }
+        .pricing { background: #0f0f18; padding: 80px 20px; text-align: center; }
+        .pricing h2 { font-size: 2.5rem; margin-bottom: 50px; }
+        .price-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; max-width: 1000px; margin: 0 auto; }
+        .price-card { background: #1a1a2e; border-radius: 20px; padding: 40px; border: 2px solid #2a2a3a; position: relative; }
+        .price-card.featured { border: 2px solid #00ff88; transform: scale(1.05); }
+        .price-card.featured::before { content: "MOST POPULAR"; position: absolute; top: -15px; left: 50%; transform: translateX(-50%); background: #00ff88; color: #000; padding: 5px 20px; font-size: 0.7rem; font-weight: bold; border-radius: 20px; }
+        .price { font-size: 3rem; font-weight: bold; color: #00ff88; margin: 20px 0; }
+        .price span { font-size: 1rem; color: #888; }
+        .features { list-style: none; margin-bottom: 30px; text-align: left; }
+        .features li { padding: 10px 0; border-bottom: 1px solid #2a2a3a; }
+        .features li::before { content: "✓ "; color: #00ff88; }
+        .btn { display: block; width: 100%; padding: 15px; border-radius: 10px; border: none; font-size: 1.1rem; font-weight: bold; cursor: pointer; text-decoration: none; }
+        .btn-primary { background: linear-gradient(90deg, #00ff88, #00d4ff); color: #000; }
+        .btn-secondary { background: transparent; border: 2px solid #444; color: #fff; }
+        .strategy { background: linear-gradient(135deg, #1a1a2e 0%, #0f0f18 100%); padding: 80px 20px; }
+        .strategy h2 { text-align: center; font-size: 2.5rem; margin-bottom: 50px; }
+        .indicators { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; max-width: 1000px; margin: 0 auto; }
+        .indicator { background: #12121a; padding: 25px; border-radius: 12px; text-align: center; }
+        .indicator-icon { font-size: 2rem; margin-bottom: 15px; }
+        .footer { text-align: center; padding: 60px 20px; color: #666; border-top: 1px solid #222; }
+        .affiliate { background: #1a472a; padding: 30px; border-radius: 12px; margin-top: 40px; }
+        .affiliate h4 { color: #00ff88; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <p class="tagline">Based on Zero Hedge's Alpha Bundle Strategy</p>
+        <h1>🤖 Trading Alpha Bot</h1>
+        <p>Automated trading signals powered by the proven Trading Alpha™ methodology. Multi-timeframe analysis. Real-time alerts. Institutional-grade signals.</p>
+        
+        <div class="stats">
+            <div class="stat"><div class="stat-num">5</div><div class="stat-label">Indicator Suites</div></div>
+            <div class="stat"><div class="stat-num">3</div><div class="stat-label">Timeframes</div></div>
+            <div class="stat"><div class="stat-num">∞</div><div class="stat-label">Markets</div></div>
+            <div class="stat"><div class="stat-num">24/7</div><div class="stat-label">Scanning</div></div>
+        </div>
+        
+        <a href="#pricing" class="btn btn-primary" style="max-width: 300px; margin: 0 auto;">Get Access →</a>
+    </section>
+    
+    <section class="grid">
+        <div class="card">
+            <div class="card-icon">🎯</div>
+            <h3>Alpha Trend Suite</h3>
+            <p>Macro trend identification with Micro Trend Dots for early signals. Catches reversals before they happen.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">📈</div>
+            <h3>HTF/LTF Suite</h3>
+            <p>High & Low Time Frame volatility squeeze detection. Catches breakouts before they explode.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">✅</div>
+            <h3>Confirmation Suite</h3>
+            <p>Alpha Thrust, RSI Divergences, Dynamic S/R. Stack confirmations for high-probability setups.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">📱</div>
+            <h3>Real-Time Alerts</h3>
+            <p>Telegram, Discord, Email notifications. Never miss a signal.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">📊</div>
+            <h3>Backtesting</h3>
+            <p>Test strategies against historical data. Validate before risking capital.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">🛡️</div>
+            <h3>Risk Management</h3>
+            <p>Built-in position sizing, stop losses, and take profit levels.</p>
+        </div>
+    </section>
+    
+    <section class="strategy">
+        <h2>🎯 Strategy Components</h2>
+        <div class="indicators">
+            <div class="indicator">
+                <div class="indicator-icon">🟢</div>
+                <h4>Micro Trend Dots</h4>
+                <p>Earliest signal of trend change</p>
+            </div>
+            <div class="indicator">
+                <div class="indicator-icon">📊</div>
+                <h4>Macro Trend Bars</h4>
+                <p>Strong trend identification</p>
+            </div>
+            <div class="indicator">
+                <div class="indicator-icon">💪</div>
+                <h4>Strength Arrows</h4>
+                <p>Trend continuation signals</p>
+            </div>
+            <div class="indicator">
+                <div class="indicator-icon">🔄</div>
+                <h4>Reversal Candles</h4>
+                <p>Turquoise/Yellow "R" bars</p>
+            </div>
+            <div class="indicator">
+                <div class="indicator-icon">⏰</div>
+                <h4>Topping Signals</h4>
+                <p>Local top detection</p>
+            </div>
+            <div class="indicator">
+                <div class="indicator-icon">💥</div>
+                <h4>Squeeze Breakouts</h4>
+                <p>Volatility squeeze detection</p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="pricing" class="pricing">
+        <h2>💰 Pricing Plans</h2>
+        <div class="price-cards">
+            <div class="price-card">
+                <h3>🚀 Starter</h3>
+                <div class="price">$99<span>/month</span></div>
+                <ul class="features">
+                    <li>Real-time signals</li>
+                    <li>Telegram alerts</li>
+                    <li>5 crypto pairs</li>
+                    <li>Basic indicators</li>
+                    <li>Email support</li>
+                </ul>
+                <a href="#" class="btn btn-secondary">Start Free Trial</a>
+            </div>
+            
+            <div class="price-card featured">
+                <h3>💼 Pro Trader</h3>
+                <div class="price">$297<span>/month</span></div>
+                <ul class="features">
+                    <li>Everything in Starter</li>
+                    <li>All markets (Crypto, Forex, Stocks)</li>
+                    <li>Unlimited pairs</li>
+                    <li>HTF + LTF Suites</li>
+                    <li>Confirmation Suite</li>
+                    <li>Discord alerts</li>
+                    <li>Priority support</li>
+                    <li>Strategy backtesting</li>
+                </ul>
+                <a href="#" class="btn btn-primary">Get Started</a>
+            </div>
+            
+            <div class="price-card">
+                <h3>🏢 Institutional</h3>
+                <div class="price">$997<span>/month</span></div>
+                <ul class="features">
+                    <li>Everything in Pro</li>
+                    <li>API access</li>
+                    <li>Custom integrations</li>
+                    <li>Dedicated server</li>
+                    <li>White-label option</li>
+                    <li>1-on-1 training</li>
+                    <li>SLA guarantee</li>
+                    <li>Phone support</li>
+                </ul>
+                <a href="#" class="btn btn-secondary">Contact Sales</a>
+            </div>
+        </div>
+        
+        <div class="affiliate" style="max-width: 800px; margin: 50px auto 0;">
+            <h4>💰 Earn While You Trade</h4>
+            <p>Use our <a href="https://www.tradingview.com/gopro/" style="color: #00ff88;">TradingView affiliate link</a> to earn 30% commission on referrals. Free for all members!</p>
+        </div>
+    </section>
+    
+    <section class="grid" style="background: #0f0f18;">
+        <h2 style="text-align: center; grid-column: 1/-1; margin-bottom: 20px;">📚 Educational Resources</h2>
+        <div class="card">
+            <h3>📖 Alpha Trend Course</h3>
+            <p>Master the Alpha Trend methodology. Learn to identify trends, reversals, and topping patterns.</p>
+            <p style="color: #00ff88; font-weight: bold;">$297</p>
+            <a href="#" class="btn btn-secondary">Learn More</a>
+        </div>
+        <div class="card">
+            <h3>💥 Squeeze Breakout System</h3>
+            <p>The most powerful setup in trading. Learn to catch volatility breakouts early.</p>
+            <p style="color: #00ff88; font-weight: bold;">$497</p>
+            <a href="#" class="btn btn-secondary">Learn More</a>
+        </div>
+        <div class="card">
+            <h3>🎓 Complete Trading Alpha</h3>
+            <p>Everything + live trading sessions, community access, and ongoing mentorship.</p>
+            <p style="color: #00ff88; font-weight: bold;">$997</p>
+            <a href="#" class="btn btn-secondary">Learn More</a>
+        </div>
+    </section>
+    
+    <footer class="footer">
+        <p>🤖 Trading Alpha Bot - Based on Zero Hedge's Alpha Bundle</p>
+        <p style="margin-top: 10px;">Not financial advice. Trade responsibly.</p>
+        <p style="margin-top: 20px; font-size: 0.8rem;">Questions? Email sam.moltx@gmail.com</p>
+    </footer>
+</body>
+</html>

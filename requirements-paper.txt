@@ -1,0 +1,17 @@
+# Paper Trading System Dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+pyyaml>=6.0
+python-dotenv>=1.0.0
+asyncio>=3.4.3
+aiohttp>=3.8.0
+
+# Historical Data
+yfinance>=0.2.0
+
+# Exchange Data (optional)
+ccxt>=4.0.0
+
+# Notifications
+python-telegram-bot>=20.0
+requests>=2.31.0
